@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.awdemo.app",
+    "sha256_cert_fingerprints": [
+      "70:DF:35:AA:FF:15:27:E8:17:EA:76:6F:42:A5:07:51:E6:B8:08:22"
+    ]
+  }
+}]
